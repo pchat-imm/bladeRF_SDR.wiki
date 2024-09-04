@@ -23,5 +23,8 @@ cell_cfg:
     nof_ul_symbols: 0
 ```
 
+speedtest of CPE (UE) \
+<img src="https://github.com/user-attachments/assets/b16c0c06-8597-4400-a50a-8140c887beb5" width="25%" height="auto">
+
 
 

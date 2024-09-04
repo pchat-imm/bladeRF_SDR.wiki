@@ -24,7 +24,7 @@ cell_cfg:
 ```
 
 speedtest of CPE (UE) \
-<img src="https://github.com/user-attachments/assets/b16c0c06-8597-4400-a50a-8140c887beb5" width="25%" height="auto">
+<img src="https://github.com/user-attachments/assets/b16c0c06-8597-4400-a50a-8140c887beb5" width="30%" height="auto">
 
 
 2. RAN Slicing
@@ -75,8 +75,8 @@ change on open5gs' webui to config SIM card for the UE
      sd: 000001
 ```
 
-At slice#1 (sst:1, sd:1), with min_PRB: 10, max_PRB:10
-<img src="https://github.com/user-attachments/assets/6ebed3dd-a6ff-4aa1-9933-1c20be4e00d0" width="25%" height="auto">
+At slice#1 (sst:1, sd:1), with min_PRB: 10, max_PRB:10 \
+<img src="https://github.com/user-attachments/assets/6ebed3dd-a6ff-4aa1-9933-1c20be4e00d0" width="30%" height="auto">
 
-At slice#2 (sst:1, sd:2) with min_PRB:0, max_PRB:100
-<img src="https://github.com/user-attachments/assets/af2019ae-cbb7-4c2c-a84b-15f578b462a2" width="25%" height="auto">
+At slice#2 (sst:1, sd:2) with min_PRB:0, max_PRB:100 \
+<img src="https://github.com/user-attachments/assets/af2019ae-cbb7-4c2c-a84b-15f578b462a2" width="30%" height="auto">

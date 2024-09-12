@@ -73,6 +73,9 @@ change on open5gs' webui to config SIM card for the UE
 ```
      sst: 1
      sd: 000001
+
+or   sst:1
+     sd: 000002
 ```
 
 At slice#1 (sst:1, sd:1), with min_PRB: 10, max_PRB:10 \

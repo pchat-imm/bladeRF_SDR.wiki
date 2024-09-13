@@ -83,3 +83,28 @@ At slice#1 (sst:1, sd:1), with min_PRB: 10, max_PRB:10 \
 
 At slice#2 (sst:1, sd:2) with min_PRB:0, max_PRB:100 \
 <img src="https://github.com/user-attachments/assets/af2019ae-cbb7-4c2c-a84b-15f578b462a2" width="30%" height="auto">
+
+after slicing, it may affect th subscriber list of open5gs. The open5gs will return that the list only contains of specific `sst` and `sd`
+1. drop existing subscriber
+```
+## enter mongosh
+>> mongosh
+
+## go to open5gs database
+test> use open5gs
+
+## find subscriber
+open5gs> db.subscribers.find()
+
+## drop exisiting subscriber
+open5gs> db.subscribers.drop()
+
+## check the subscriber list again
+open5gs> db.subscibers.find()
+```
+2. add the subscriber again
+```
+./open5gs-dbctl add 901700000062714 DF8CBC862DB172C13CF09C37D7077009 0357A1719313FE31EA8112131810C98F
+./open5gs-dbctl add 901700000062713 96E5235D7BD18E48BEF1B85521383C4E B1C0A05123C419D615B71EC0F8CE13AB
+```
+3. config on `127.0.0.1:9999` to change into `IPv4`
